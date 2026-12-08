@@ -339,6 +339,10 @@ address { font-style: normal; font-size: 19px; line-height: 1.6; padding: 20px 0
 .inquire-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: clamp(32px, 6vw, 88px); align-items: start; }
 .inquire-copy h2 { margin-bottom: 20px; }
 .inquire-copy p:not(.eyebrow) { color: rgba(246,240,230,.82); font-size: 17px; max-width: 40ch; }
+.inquire-copy .inquire-phone { margin-top: 16px; }
+.inquire-copy .inquire-phone a { color: var(--cream); font-weight: 700; white-space: nowrap; }
+.footer-inner p a { color: inherit; text-decoration: none; }
+.footer-inner p a:hover { color: var(--cream); }
 .inquiry-form { background: var(--paper); color: var(--ink); padding: clamp(24px, 4vw, 44px); border-radius: var(--radius); display: grid; gap: 18px; }
 .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .field { display: grid; gap: 6px; }
